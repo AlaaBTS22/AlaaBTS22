@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Cybersecurity graduate</b> · SOC &amp; incident response · Penetration testing · Secure software development<br>
-  <a href="https://alaa-batais.sooomabatais.chatgpt.site/">Portfolio</a> ·
+  <a href="https://alaabts22.github.io/the-intruder/en/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/alaa-batais/">LinkedIn</a> ·
   <a href="https://github.com/AlaaBTS22/project-gallery">Project gallery</a>
 </p>
@@ -41,9 +41,9 @@ I'm a cybersecurity graduate of King Saud University (First-Class Honors). My ma
 
 > **ABG: Agent Behavior Guard** · *IS CyberNext 2026 finalist (one of 14 projects in the final)*
 >
-> **My role: I led the development and testing of the security gateway.**
+> **My role: contributor. I set up and ran the system with Docker Compose for the final demo.**
 >
-> ABG is a gateway that checks an AI agent's permissions before its requests run. I built and tested its request routing, agent registry and permission checks, wrote the automated tests for the approval, suspension and agent-key flows, and packaged the demo with Docker Compose.
+> ABG is a gateway that checks an AI agent's permissions before its requests run. It covers request routing, an agent registry and permission checks.
 >
 > `Team project · private repository`
 
