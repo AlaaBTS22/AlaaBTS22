@@ -41,9 +41,9 @@ I'm a cybersecurity graduate of King Saud University (First-Class Honors). My ma
 
 > **ABG: Agent Behavior Guard** · *IS CyberNext 2026 finalist (one of 14 projects in the final)*
 >
-> **My role: contributor. I set up and ran the system with Docker Compose for the final demo.**
+> **My role: I led the development and testing of the security gateway.**
 >
-> ABG is a gateway that checks an AI agent's permissions before its requests run. It covers request routing, an agent registry and permission checks.
+> ABG is a gateway that checks an AI agent's permissions before its requests run. It covers request routing, an agent registry and permission checks. I also set up and ran the system with Docker Compose for the final demo.
 >
 > `Team project · private repository`
 
